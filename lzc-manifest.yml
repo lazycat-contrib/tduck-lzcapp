@@ -26,8 +26,8 @@ services:
         - mysqladmin ping -h localhost
       start_period: 5m30s
   tduck-platform:
-    # upstream: tduckcloud/tduck-platform:latest@sha256:c32ea05f41386e84ed1442d4c363a24188897129e959502f09eb0a6b3c63f4b1
-    image: registry.lazycat.cloud/czyt/tduckcloud/tduck-platform:d4889ee6a262b456
+    # upstream: tduckcloud/tduck-platform:latest@sha256:0b47846464c884f3930575b6e797dcb5cf723935fc4359b360da501b6bad43fb
+    image: registry.lazycat.cloud/czyt/tduckcloud/tduck-platform:556f49d17e6ea6e0
     environment:
       - JAVA_OPTS=-Duser.language=zh -XX:+UseG1GC
       - TZ=Asia/Shanghai
